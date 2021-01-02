@@ -14,7 +14,7 @@ Type in Better of Fabric
 
 You may need to scroll down a bit.
 
-Click the purple install button over top the All of fabric logo.
+Click the purple install button over top the Better of Fabric logo.
 Multimc
 Go to [Better of Fabric files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric/files)
 Click on the name of the top most entry, which is the latest version.
