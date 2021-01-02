@@ -1,4 +1,4 @@
-**### Client**
+# Client
 ## Twitch/Curseforge on Overwolf
 In twitch go to:
 
