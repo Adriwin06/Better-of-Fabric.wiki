@@ -10,13 +10,13 @@ Browse Modpacks
 
 To the right select the search box.
 
-Type in All of fabric 3
+Type in Better of Fabric
 
 You may need to scroll down a bit.
 
 Click the purple install button over top the All of fabric logo.
 Multimc
-Go to All of fabric 3 files page on curseforge
+Go to [Better of Fabric files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric/files)
 Click on the name of the top most entry, which is the latest version.
 It will bring you to a very similar page, but now you should see a Download button to the right of the name.
 Click the Download Button
