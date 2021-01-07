@@ -1,5 +1,5 @@
 # Client
-## Twitch/Curseforge on Overwolf
+## Twitch/[CurseForge on Overwolf](https://curseforge.overwolf.com/)
 In twitch go to:
 
 1. Mods
@@ -17,7 +17,7 @@ You may need to scroll down a bit.
 
 6. Click the purple install button over top the Better of Fabric logo.
 
-## Multimc
+## [MultiMC](https://multimc.org/)
 
 1. Go to [Better of Fabric files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric/files)
 2. Click on the name of the top most entry, which is the latest version.
