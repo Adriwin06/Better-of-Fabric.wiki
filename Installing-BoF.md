@@ -1,11 +1,11 @@
 # Client
-## Twitch/[CurseForge on Overwolf](https://curseforge.overwolf.com/)
-In twitch go to:
+## [CurseForge on Overwolf](https://curseforge.overwolf.com/)
+In CurseForge go to:
 
-1. Mods
+1. Home
 2. Minecraft
 
-Half way in the window you will see
+In The top of the the window you will see
 
 3. Browse Modpacks
 
