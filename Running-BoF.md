@@ -14,6 +14,6 @@ Most often, the wrong java version is being used or architecture. Follow the tut
 
 The next most common problem is how much RAM is allocated to minecraft. I suggest setting around 5G to 6G, any more than that and garbage collection can become an issue, any less and your game may not have enough RAM to run correctly.
 
-* [Adjusting RAM Settings in CurseForge](https://imgur.com/b76YS8s)
+* [Adjusting RAM Settings in CurseForge](https://imgur.com/a/kRbPKSX)
 
 * [RAM Settings is Multimc](https://imgur.com/ycIfWsZ)
