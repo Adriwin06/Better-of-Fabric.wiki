@@ -16,4 +16,4 @@ The next most common problem is how much RAM is allocated to minecraft. I sugges
 
 * [Adjusting RAM Settings in CurseForge](https://imgur.com/a/kRbPKSX)
 
-* [RAM Settings is Multimc](https://imgur.com/ycIfWsZ)
+* [RAM Settings in Multimc](https://imgur.com/ycIfWsZ)
