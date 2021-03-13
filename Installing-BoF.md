@@ -11,7 +11,7 @@ In The top of the the window you will see
 
 4. To the right select the search box.
 
-5. Type in Better of Fabric
+5. Type in [Better of Fabric](https://www.curseforge.com/minecraft/modpacks/better-of-fabric)
 
 You may need to scroll down a bit.
 
