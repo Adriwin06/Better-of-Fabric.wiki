@@ -1,4 +1,3 @@
-Running AOF3
 ### Client Side Issues
 
 ## Issues with JAVA:
